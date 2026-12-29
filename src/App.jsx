@@ -1,8 +1,11 @@
+import Cabecalho from "./components/cabecalho.jsx";
+
 function App() {
     return (
-        <h1>Gestão de Produtos</h1>
-        
+        <header>
+            <Cabecalho />
+        </header>
     )
 }
 
-export default App
+export default App;
