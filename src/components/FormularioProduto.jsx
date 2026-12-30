@@ -54,7 +54,7 @@ const FormularioProduto = () => {
                 </select>
             </div>
             <div>
-                <label htmlForl="preco">Preço (R$)</label>
+                <label htmlFor="preco">Preço (R$)</label>
                 <input type="number" 
                     id="preco" 
                     name="preco" 
@@ -76,7 +76,7 @@ const FormularioProduto = () => {
                     placeholder="0"/>
             </div>
             <div>
-                <BotaoLimpar onLimpar={handleLimpar}>Limpar</BotaoLimpar>
+                <BotaoLimpar onLimpar={handleLimpar}/>
                 <button type="submit">Cadastrar produto</button>
             </div>
         </form>
